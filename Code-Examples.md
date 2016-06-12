@@ -63,3 +63,38 @@ t.addOnChange(function() {
 Result:
 
 ![a large stop block in horizontal mode](https://github.com/Airhogs777/sb3-theme/raw/master/resources/big-stop.png)
+
+## style all inputs
+```javascript
+    //initialize a new Sb3Theme object and store it in the variable "t"
+    var t = new Sb3Theme();
+
+    // "addInit" funcions only run when the editor is first opened
+    t.addInit(function() {
+
+      // using CSS, style paths an text inside elements with the class "black"
+      t.css.innerHTML += `
+      .black > path {
+        fill: black;
+      }
+      .black > g > text { /* the text inside inputs is in another group */
+        font-family: serif;
+        fill: red;
+      }`;
+    });
+
+    // "addOnChange" functions run whenever the number of blocks changes
+    t.addOnChange(function() {
+
+      // find all the SVG groups of the inputs for all blocks
+      var inputs = t.getInputs(t.allBlocks);
+
+      // give them all the class name "black"
+      inputs.forEach(function(elem) {
+        elem.classList.add("black");
+      });
+    });
+```
+Result:
+
+![some blocks with styled inputs](https://github.com/Airhogs777/sb3-theme/raw/master/resources/black-red-inputs.png)
