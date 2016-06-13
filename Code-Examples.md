@@ -38,15 +38,11 @@ Result:
 //initialize a new Sb3Theme object and store it in the variable "t"
 var t = new Sb3Theme();
 
-// "addInit" functions only run when the editor is first opened
-t.addInit(function() {
-
-  // using CSS, change the styles for children of elements with the class "stop"
+// using CSS, change the styles for children of elements with the class "stop"
   t.css.innerHTML += `
   .stop > path {
     transform: scale(1.5);
   }`
-});
 
 // "addOnChange" functions run whenever the number of blocks changes
 t.addOnChange(function() {
