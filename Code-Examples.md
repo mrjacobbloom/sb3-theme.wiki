@@ -39,7 +39,7 @@ Result:
 var t = new Sb3Theme();
 
 // using CSS, change the styles for children of elements with the class "stop"
-  t.css.innerHTML += `
+t.css.innerHTML += `
   .stop > path {
     transform: scale(1.5);
   }`
@@ -62,34 +62,30 @@ Result:
 
 ## style all inputs
 ```javascript
-    //initialize a new Sb3Theme object and store it in the variable "t"
-    var t = new Sb3Theme();
+//initialize a new Sb3Theme object and store it in the variable "t"
+var t = new Sb3Theme();
 
-    // "addInit" funcions only run when the editor is first opened
-    t.addInit(function() {
+// using CSS, style paths an text inside elements with the class "black"
+t.css.innerHTML += `
+ .black > path {
+   fill: black;
+ }
+ .black > g > text { /* the text inside inputs is in another group */
+   font-family: serif;
+   fill: red;
+ }`;
 
-      // using CSS, style paths an text inside elements with the class "black"
-      t.css.innerHTML += `
-      .black > path {
-        fill: black;
-      }
-      .black > g > text { /* the text inside inputs is in another group */
-        font-family: serif;
-        fill: red;
-      }`;
-    });
+// "addOnChange" functions run whenever the number of blocks changes
+t.addOnChange(function() {
 
-    // "addOnChange" functions run whenever the number of blocks changes
-    t.addOnChange(function() {
+ // find all the SVG groups of the inputs for all blocks
+ var inputs = t.getInputs(t.allBlocks);
 
-      // find all the SVG groups of the inputs for all blocks
-      var inputs = t.getInputs(t.allBlocks);
-
-      // give them all the class name "black"
-      inputs.forEach(function(elem) {
-        elem.classList.add("black");
-      });
-    });
+ // give them all the class name "black"
+ inputs.forEach(function(elem) {
+   elem.classList.add("black");
+  });
+});
 ```
 Result:
 
