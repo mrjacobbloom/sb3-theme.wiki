@@ -1,6 +1,6 @@
 ## style all inputs
 ```html
-<script src="sb3-theme.js"></script>
+<script src="//airhogs777.github.io/sb3-theme/sb3-theme.js"></script>
 <style>
 .input-background {
   fill: black;
@@ -17,7 +17,7 @@ Result:
 
 ## add a blur filter to the repeat block
 ```html
-<script src="sb3-theme.js"></script>
+<script src="//airhogs777.github.io/sb3-theme/sb3-theme.js"></script>
 <style>
 .myRepeats .block-background {
   filter: url(#myFilter);
@@ -46,7 +46,7 @@ Result:
 
 ## make stop block big
 ```html
-<script src="sb3-theme.js"></script>
+<script src="//airhogs777.github.io/sb3-theme/sb3-theme.js"></script>
 <style>
 .stop .block-background {
   transform: scale(1.5);
