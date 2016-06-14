@@ -7,14 +7,8 @@
 }
 </style>
 <script>
-// "addInit" functions only run when the editor is first opened
-sb3theme.addInit(function() {
-
-  // add a blur filter to the SVG
-  sb3theme.addFilter(`<filter id="myFilter">
-    <feGaussianBlur in="SourceGraphic" stdDeviation="3"/>
-  </filter>`);
-});
+// add a blur filter to the SVG
+sb3theme.addFilter(`<filter id="myFilter"> <feGaussianBlur in="SourceGraphic" stdDeviation="3"/> </filter>`);
 
 // "addOnChange" functions run whenever the number of blocks changes
 sb3theme.addOnChange(function() {
