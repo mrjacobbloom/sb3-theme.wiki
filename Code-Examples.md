@@ -2,7 +2,7 @@
 ```html
 <script src="sb3-theme.js"></script>
 <style>
-path.input, .input path { /* there are a bunch of kinds of inputs to cover here */
+.input-background { /* there are a bunch of kinds of inputs to cover here */
   fill: black;
 }
 .input text {
@@ -19,7 +19,7 @@ Result:
 ```html
 <script src="sb3-theme.js"></script>
 <style>
-.myRepeats > path {
+.myRepeats .block-background {
   filter: url(#myFilter);
 }
 </style>
@@ -48,7 +48,7 @@ Result:
 ```html
 <script src="sb3-theme.js"></script>
 <style>
-.stop > path {
+.stop .block-background {
   transform: scale(1.5);
 }
 </style>
