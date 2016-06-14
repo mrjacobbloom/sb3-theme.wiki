@@ -2,7 +2,7 @@
 ```html
 <script src="sb3-theme.js"></script>
 <style>
-.input-background { /* there are a bunch of kinds of inputs to cover here */
+.input-background {
   fill: black;
 }
 .input text {
