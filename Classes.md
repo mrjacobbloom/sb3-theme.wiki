@@ -1,6 +1,8 @@
 This is a list of the classes that might be added to a block.
+
+Note that these classes will almost always be added to an input/block's `<group>` element, not the path that represents the background. The one major exception is boolean inputs, which are just a `<path>` element.
+
 # Blocks
-These classes will always be added to the block's `<group>` element, not the path that represents the background.
 ## Category Names
 * `operators`
 * `looks`
@@ -26,5 +28,5 @@ Inputs all receive the `input` class. They'll also receive one of the following 
 * `input-dropdown`
 * `input-boolean` - this will be on the path itself, as opposed to on a `<group>`
 
-# Others
+# Other
 * `insertion-marker` - it's one of those "ghost blocks" that appear while you're dragging something, it'll have this class.
