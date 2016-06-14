@@ -1,3 +1,20 @@
+## style all inputs
+```html
+<script src="sb3-theme.js"></script>
+<style>
+path.input, .input path { /* there are a bunch of kinds of inputs to cover here */
+  fill: black;
+}
+.input text {
+  font-family: serif;
+  fill: red !important;
+}
+</style>
+```
+Result:
+
+![some blocks with styled inputs](https://github.com/Airhogs777/sb3-theme/raw/master/resources/black-red-inputs.png)
+
 ## add a blur filter to the repeat block
 ```html
 <script src="sb3-theme.js"></script>
@@ -51,20 +68,3 @@ sb3theme.addOnChange(function() {
 Result:
 
 ![a large stop block in horizontal mode](https://github.com/Airhogs777/sb3-theme/raw/master/resources/big-stop.png)
-
-## style all inputs
-```html
-<script src="sb3-theme.js"></script>
-<style>
-path.input, .input path { /* there are a bunch of kinds of inputs to cover here */
-  fill: black;
-}
-.input text {
-  font-family: serif;
-  fill: red !important;
-}
-</style>
-```
-Result:
-
-![some blocks with styled inputs](https://github.com/Airhogs777/sb3-theme/raw/master/resources/black-red-inputs.png)
