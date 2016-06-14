@@ -34,4 +34,4 @@ Inputs all receive the `input` class. They'll also receive one of the following 
 The background `<path>` element for each input has the class `input-background`.
 
 # Other
-* `insertion-marker` - it's one of those "ghost blocks" that appear while you're dragging something, it'll have this class.
+* `insertion-marker` - insertion markers are those "ghost blocks" that appear while you're dragging something. They'll have this class.
