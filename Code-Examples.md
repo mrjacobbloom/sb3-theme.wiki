@@ -62,12 +62,12 @@ Result:
 ```html
 <script src="sb3-theme.js"></script>
 <style>
-.input path { /* there are a bunch of kins of inputs to worry about, so this might be too general */
+path.input, .input path { /* there are a bunch of kinds of inputs to cover here */
   fill: black;
 }
 .input text {
   font-family: serif;
-  fill: red;
+  fill: red !important;
 }
 </style>
 ```
