@@ -25,3 +25,6 @@ Inputs all receive the `input` class. They'll also receive one of the following 
 * `input-string`
 * `input-dropdown`
 * `input-boolean` - this will be on the path itself, as opposed to on a `<group>`
+
+# Others
+* `insertion-marker` - it's one of those "ghost blocks" that appear while you're dragging something, it'll have this class.
