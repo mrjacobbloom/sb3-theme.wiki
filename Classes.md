@@ -1,0 +1,27 @@
+This is a list of the classes that might be added to a block.
+# Blocks
+These classes will always be added to the block's `<group>` element, not the path that represents the background.
+## Category Names
+* `operators`
+* `looks`
+* `motion`
+* `control`
+* `events`
+
+## Shapes
+* `stack`
+* `cap`
+* `boolean`
+* `number` - formerly reporter, but now there's a string-reporter shape
+* `string` - this is new. It's rectangular to match the input
+* `hat`
+* `c-block` - a normal c-block, like `if` or `repeat until`
+* `c-end` - a terminal c-block, like `forever`
+* `c-else` - an if-else block
+
+# Inputs
+Inputs all receive the `input` class. They'll also receive one of the following classes to reflect their type:
+* `input-number`
+* `input-string`
+* `input-dropdown`
+* `input-boolean` - this will be on the path itself, as opposed to on a `<group>`
