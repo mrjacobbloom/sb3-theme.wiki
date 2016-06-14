@@ -8,10 +8,10 @@
 </style>
 <script>
 // "addInit" functions only run when the editor is first opened
-t.addInit(function() {
+sb3theme.addInit(function() {
 
   // add a blur filter to the SVG
-  t.addFilter(`<filter id="myFilter">
+  sb3theme.addFilter(`<filter id="myFilter">
     <feGaussianBlur in="SourceGraphic" stdDeviation="3"/>
   </filter>`);
 });
