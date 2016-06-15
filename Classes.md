@@ -4,7 +4,7 @@ Note that these classes will almost always be added to an input/block's `<group>
 
 # Blocks
 
-The background `<path>` element for each block has the class `block-background`.
+The block group itself gets the class `block`. The background `<path>` element for each block has the class `block-background`.
 
 ## Category Names
 * `operators`
