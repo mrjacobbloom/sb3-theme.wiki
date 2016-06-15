@@ -1,5 +1,5 @@
 ## Overview
-**sb3-theme** adds a number of [classes](https://github.com/Airhogs777/sb3-theme/wiki/Classes) to `<group>` elements (or in the special case of boolean inputs, `<path>` elements), that make it easy to style Scratch-Blocks. It adds these classes to the following:
+**sb3-theme** adds a number of [classes](https://github.com/Airhogs777/sb3-theme/wiki/Classes) to `<g>` elements (or in the special case of boolean inputs, `<path>` elements), that make it easy to style Scratch-Blocks. It adds these classes to the following:
 * blocks
 * inputs
 * insertion markers (ghost blocks)
