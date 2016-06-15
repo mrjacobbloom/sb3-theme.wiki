@@ -69,44 +69,17 @@ Result:
 
 ![a large stop block in horizontal mode](https://github.com/Airhogs777/sb3-theme/raw/master/resources/big-stop.png)
 
-## userscript to make controls black
-```javascript
-// ==UserScript==
-// @name         sb3-theme black controls
-// @include     /^.*/(vertical|horizontal)_playground.html?$/
-// @grant        none
-// ==/UserScript==
-
-(function() {
-    'use strict';
-
-    var script = document.createElement("script");
-    script.setAttribute("src","//airhogs777.github.io/sb3-theme/sb3-theme.js");
-    document.head.appendChild(script);
-
-    var style = document.createElement("style");
-    style.innerHTML = ".control .block-background {fill: black;}";
-    document.head.appendChild(style);
-})();
-```
-
 ## userscript to add bevel filter
-(bevel filter created by [@as-com](https://github.com/as-com) and stolen with love from from [tjvr/scratchblocks](https://github.com/tjvr/scratchblocks))
-```javascript
 // ==UserScript==
-// @name         sb3-theme Bevel
-// @include     /^.*/(vertical|horizontal)_playground.html?$/
+// @name         add bevel filter
+// @include      /^.*/(vertical|horizontal)_playground.html?$/
 // @grant        none
+// @require      https://airhogs777.github.io/sb3-theme/sb3-theme.js
 // ==/UserScript==
 
 (function() {
     'use strict';
-
-    var script = document.createElement("script");
-    script.setAttribute("src","//airhogs777.github.io/sb3-theme/sb3-theme.js");
-    document.head.appendChild(script);
-    script.addEventListener("load", function() {
-        sb3theme.addFilter(`<filter id="bevelFilter" x0="-50%" y0="-50%" width="200%" height="200%">
+    sb3theme.addFilter(`<filter id="bevelFilter" x0="-50%" y0="-50%" width="200%" height="200%">
             <feGaussianBlur result="blur-1" in="SourceAlpha" stdDeviation="1 1" />
             <feFlood result="flood-2" in="undefined" flood-color="#fff" flood-opacity="0.15" />
             <feOffset result="offset-3" in="blur-1" dx="1" dy="1" />
@@ -122,7 +95,6 @@ Result:
             <feMergeNode in="comp-9" />
             </feMerge>
             </filter>`);
-    });
 
     var style = document.createElement("style");
     style.innerHTML = ".block .block-background {filter: url(#bevelFilter); stroke: none;}";
