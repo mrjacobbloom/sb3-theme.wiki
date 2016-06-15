@@ -68,3 +68,64 @@ sb3theme.addOnChange(function() {
 Result:
 
 ![a large stop block in horizontal mode](https://github.com/Airhogs777/sb3-theme/raw/master/resources/big-stop.png)
+
+## userscript to make controls black
+```javascript
+// ==UserScript==
+// @name         sb3-theme black controls
+// @include     /^.*/(vertical|horizontal)_playground.html?$/
+// @grant        none
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    var script = document.createElement("script");
+    script.setAttribute("src","//airhogs777.github.io/sb3-theme/sb3-theme.js");
+    document.head.appendChild(script);
+
+    var style = document.createElement("style");
+    style.innerHTML = ".control .block-background {fill: black;}";
+    document.head.appendChild(style);
+})();
+```
+
+## userscript to add bevel filter
+(bevel filter create by [@as-com](https://github.com/as-com) and stolen with love from from [tjvr/scratchblocks](https://github.com/tjvr/scratchblocks))
+```javascript
+// ==UserScript==
+// @name         sb3-theme Bevel
+// @include     /^.*/(vertical|horizontal)_playground.html?$/
+// @grant        none
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    var script = document.createElement("script");
+    script.setAttribute("src","//airhogs777.github.io/sb3-theme/sb3-theme.js");
+    document.head.appendChild(script);
+    script.addEventListener("load", function() {
+        sb3theme.addFilter(`<filter id="bevelFilter" x0="-50%" y0="-50%" width="200%" height="200%">
+            <feGaussianBlur result="blur-1" in="SourceAlpha" stdDeviation="1 1" />
+            <feFlood result="flood-2" in="undefined" flood-color="#fff" flood-opacity="0.15" />
+            <feOffset result="offset-3" in="blur-1" dx="1" dy="1" />
+            <feComposite result="comp-4" operator="arithmetic" in="SourceAlpha" in2="offset-3" k2="1" k3="-1" />
+            <feComposite result="comp-5" operator="in" in="flood-2" in2="comp-4" />
+            <feFlood result="flood-6" in="undefined" flood-color="#000" flood-opacity="0.7" />
+            <feOffset result="offset-7" in="blur-1" dx="-1" dy="-1" />
+            <feComposite result="comp-8" operator="arithmetic" in="SourceAlpha" in2="offset-7" k2="1" k3="-1" />
+            <feComposite result="comp-9" operator="in" in="flood-6" in2="comp-8" />
+            <feMerge result="merge-10">
+            <feMergeNode in="SourceGraphic" />
+            <feMergeNode in="comp-5" />
+            <feMergeNode in="comp-9" />
+            </feMerge>
+            </filter>`);
+    });
+
+    var style = document.createElement("style");
+    style.innerHTML = ".block .block-background {filter: url(#bevelFilter); stroke: none;}";
+    document.head.appendChild(style);
+})();
+```
