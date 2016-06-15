@@ -1,1 +1,33 @@
-Welcome to the sb3-theme wiki!
+## Overview
+**sb3-theme** adds a number of [classes](https://github.com/Airhogs777/sb3-theme/wiki/Classes) to `<group>` elements (or in the special case of boolean inputs, `<path>` elements), that make it easy to style Scratch-Blocks. It adds these classes to the following:
+* blocks
+* inputs
+* insertion markers (ghost blocks)
+
+sb3-theme stores itself in a variable called `sb3theme`. So to access its methods an properties, you'll use the format `sb3theme.addFilter` (etc.)
+
+## Methods
+The code includes a handful of [methods](https://github.com/Airhogs777/sb3-theme/wiki/Methods-and-Properties#Methods) to help with a variety of styling-related tasks.
+
+### addOnChange
+The `addOnChange` function takes a function as its input. Whenever blocks are added that need to be styled, it'll run the input function. 
+
+### getBlocksWithText and getBlocksWithIcon
+These functions both take a string as input and return an array with the matching blocks that have been added in the last onChange cycle. `getBlocksWithText`'s text will be separated by spaces and all inputs will be ignored. So, for example, you might use "wait secs" as input. `getBlocksWithIcon` just searches for a substring of the icon's URL.
+
+These functions and `addOnChange` are best friends. For example, you might use them together to add a class to all new repeat blocks:
+```javascript
+sb3theme.addOnChange(function() {
+
+  // find all the blocks with the word "repeat"
+  var repeats = sb3theme.getBlocksWithText('repeat');
+
+  // give them all the class "myRepeats"
+  repeats.forEach(function(elem) {
+    elem.classList.add("myRepeats");
+  });
+});
+```
+
+### addFilter
+This function takes a string and waits until the SVG is initialized. Once everything's ready, it parses that string into a valid SVG node and inserts it into the workspace SVG so that the filter can be applied to blocks.
