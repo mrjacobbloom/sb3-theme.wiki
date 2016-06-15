@@ -91,7 +91,7 @@ Result:
 ```
 
 ## userscript to add bevel filter
-(bevel filter create by [@as-com](https://github.com/as-com) and stolen with love from from [tjvr/scratchblocks](https://github.com/tjvr/scratchblocks))
+(bevel filter created by [@as-com](https://github.com/as-com) and stolen with love from from [tjvr/scratchblocks](https://github.com/tjvr/scratchblocks))
 ```javascript
 // ==UserScript==
 // @name         sb3-theme Bevel
