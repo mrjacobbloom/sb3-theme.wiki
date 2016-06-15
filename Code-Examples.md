@@ -70,6 +70,8 @@ Result:
 ![a large stop block in horizontal mode](https://github.com/Airhogs777/sb3-theme/raw/master/resources/big-stop.png)
 
 ## userscript to add bevel filter
+(bevel filter created by [@as-com](https://github.com/as-com) and stolen with love from from [tjvr/scratchblocks](https://github.com/tjvr/scratchblocks))
+```javascript
 // ==UserScript==
 // @name         add bevel filter
 // @include      /^.*/(vertical|horizontal)_playground.html?$/
