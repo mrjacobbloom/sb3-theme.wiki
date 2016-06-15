@@ -96,8 +96,9 @@ Result:
             </feMerge>
             </filter>`);
 
-    var style = document.createElement("style");
-    style.innerHTML = ".block .block-background {filter: url(#bevelFilter); stroke: none;}";
-    document.head.appendChild(style);
+    sb3theme.css.innerHTML = ".block .block-background {filter: url(#bevelFilter); stroke: none;}";
 })();
 ```
+Result:
+
+![a beveled repeat block](https://github.com/Airhogs777/sb3-theme/raw/master/resources/repeat-bevel.png)
