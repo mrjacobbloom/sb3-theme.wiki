@@ -85,7 +85,11 @@ Result:
             </feMerge>
             </filter>`);
 
-    sb3theme.css.innerHTML += `.block .block-background {filter: url(#bevelFilter); stroke: none;}`;
+    sb3theme.css.innerHTML += `
+      .block .block-background {
+        filter: url(#bevelFilter);
+        stroke: none;
+      }`;
 })();
 ```
 Result:
