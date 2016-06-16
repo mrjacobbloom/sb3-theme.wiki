@@ -46,7 +46,10 @@ Result:
         elem.classList.add("stop");
       });
     });
-    sb3theme.css.innerHTML += `.stop .block-background { transform: scale(1.5); }`;
+    sb3theme.css.innerHTML += `
+      .stop .block-background {
+        transform: scale(1.5);
+      }`;
 })();
 ```
 Result:
