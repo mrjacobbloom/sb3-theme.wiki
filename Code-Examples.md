@@ -11,13 +11,13 @@
     'use strict';
 
     sb3theme.css.innerHTML += `
-.input-background {
-  fill: black;
-}
-.input text {
-  font-family: serif;
-  fill: red !important;
-}`;
+      .input-background {
+        fill: black;
+      }
+      .input text {
+        font-family: serif;
+        fill: red !important;
+      }`;
 })();
 ```
 Result:
