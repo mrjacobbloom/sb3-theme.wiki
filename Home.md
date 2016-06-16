@@ -6,10 +6,10 @@
 
 ## Using sb3-theme
 
-sb3-theme stores itself in a variable called `sb3theme`. So to access its methods and properties, you'll use the format `sb3theme.addFilter` (etc). I'll highlight the important ones here, but for a full list, see [Methods and Properties](https://github.com/Airhogs777/sb3-theme/wiki/Methods-and-Properties).
+sb3-theme stores itself in a variable called `sb3theme`. So to access its methods and properties, you'll use the format `sb3theme.addFilter` (etc). The important ones are highlighted here, but for a full list, see [Methods and Properties](https://github.com/Airhogs777/sb3-theme/wiki/Methods-and-Properties).
 
 ### sb3theme.css
-sb3-theme automatically creates a `<style>` element for you to add CSS to. This makes it particularly convenient for using in userscripts because you can load the script and add styles in one fell swoop. Personally, I recommend the format `sb3theme.css.innerHtml += ...` to avoid writing over anybody else's styles. But how you use it is up to you.
+sb3-theme automatically creates a `<style>` element for you to add CSS to. This makes it particularly convenient for using in userscripts because you can load the script and add styles in one fell swoop. We recommend the format `sb3theme.css.innerHtml += ...` to avoid writing over anybody else's styles.
 
 ### sb3theme.addOnChange()
 The `addOnChange` function takes a function as its input. Whenever blocks are added that need to be styled, it'll run the input function. 
