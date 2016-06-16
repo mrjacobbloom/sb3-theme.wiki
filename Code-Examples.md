@@ -1,75 +1,59 @@
 ## style all inputs
-```html
-<script src="//airhogs777.github.io/sb3-theme/sb3-theme.js"></script>
-<style>
+```javascript
+// ==UserScript==
+// @name         style inputs
+// @include      /^.*/(vertical|horizontal)_playground.html?$/
+// @grant        none
+// @require      https://airhogs777.github.io/sb3-theme/sb3-theme.js
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    sb3theme.css.innerHTML += `
 .input-background {
   fill: black;
 }
 .input text {
   font-family: serif;
   fill: red !important;
-}
-</style>
+}`;
+})();
 ```
 Result:
 
 ![some blocks with styled inputs](https://github.com/Airhogs777/sb3-theme/raw/master/resources/black-red-inputs.png)
 
-## add a blur filter to the repeat block
-```html
-<script src="//airhogs777.github.io/sb3-theme/sb3-theme.js"></script>
-<style>
-.myRepeats .block-background {
-  filter: url(#myFilter);
-}
-</style>
-<script>
-// add a blur filter to the SVG
-sb3theme.addFilter(`<filter id="myFilter"> <feGaussianBlur in="SourceGraphic" stdDeviation="3"/> </filter>`);
+## style a specific block
+```javascript
+// ==UserScript==
+// @name         style inputs
+// @include      /^.*/(vertical|horizontal)_playground.html?$/
+// @grant        none
+// @require      https://airhogs777.github.io/sb3-theme/sb3-theme.js
+// ==/UserScript==
 
-// "addOnChange" functions run whenever the number of blocks changes
-sb3theme.addOnChange(function() {
+(function() {
+    'use strict';
 
-  // find all the SVG groups with the word "repeat"
-  var repeats = sb3theme.getBlocksWithText('repeat');
+    sb3theme.addOnChange(function() {
 
-  // give them all the class name "myRepeats"
-  repeats.forEach(function(elem) {
-    elem.classList.add("myRepeats");
-  });
-});
-</script>
-```
-Result:
+      // find all the SVG groups with the icon 'control_stop.svg'
+      var stops = sb3theme.getBlocksWithIcon('control_stop.svg');
 
-![repeat block with blur filter](https://github.com/Airhogs777/sb3-theme/raw/master/resources/blurred-repeat.png)
-
-## make stop block big
-```html
-<script src="//airhogs777.github.io/sb3-theme/sb3-theme.js"></script>
-<style>
-.stop .block-background {
-  transform: scale(1.5);
-}
-</style>
-<script>
-sb3theme.addOnChange(function() {
-
-  // find all the SVG groups with the icon 'control_stop.svg'
-  var stops = sb3theme.getBlocksWithIcon('control_stop.svg');
-
-  // give them all the class name "stop"
-  stops.forEach(function(elem) {
-    elem.classList.add("stop");
-  });
-});
-</script>
+      // give them all the class name "stop"
+      stops.forEach(function(elem) {
+        elem.classList.add("stop");
+      });
+    });
+    sb3theme.css.innerHTML += `.stop .block-background { transform: scale(1.5); }`;
+})();
 ```
 Result:
 
 ![a large stop block in horizontal mode](https://github.com/Airhogs777/sb3-theme/raw/master/resources/big-stop.png)
 
-## userscript to add bevel filter
+## add bevel filter
 (bevel filter created by [@as-com](https://github.com/as-com) and stolen with love from from [tjvr/scratchblocks](https://github.com/tjvr/scratchblocks))
 ```javascript
 // ==UserScript==
@@ -98,9 +82,38 @@ Result:
             </feMerge>
             </filter>`);
 
-    sb3theme.css.innerHTML = ".block .block-background {filter: url(#bevelFilter); stroke: none;}";
+    sb3theme.css.innerHTML += `.block .block-background {filter: url(#bevelFilter); stroke: none;}`;
 })();
 ```
 Result:
 
 ![a beveled repeat block](https://github.com/Airhogs777/sb3-theme/raw/master/resources/repeat-bevel.png)
+
+## non-userscript: add a blur filter a specific block
+```html
+<script src="//airhogs777.github.io/sb3-theme/sb3-theme.js"></script>
+<style>
+.myRepeats .block-background {
+  filter: url(#myFilter);
+}
+</style>
+<script>
+// add a blur filter to the SVG
+sb3theme.addFilter(`<filter id="myFilter"> <feGaussianBlur in="SourceGraphic" stdDeviation="3"/> </filter>`);
+
+// "addOnChange" functions run whenever the number of blocks changes
+sb3theme.addOnChange(function() {
+
+  // find all the SVG groups with the word "repeat"
+  var repeats = sb3theme.getBlocksWithText('repeat');
+
+  // give them all the class name "myRepeats"
+  repeats.forEach(function(elem) {
+    elem.classList.add("myRepeats");
+  });
+});
+</script>
+```
+Result:
+
+![repeat block with blur filter](https://github.com/Airhogs777/sb3-theme/raw/master/resources/blurred-repeat.png)
