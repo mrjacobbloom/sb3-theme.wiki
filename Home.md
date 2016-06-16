@@ -1,15 +1,14 @@
-## Overview
 **sb3-theme** adds a number of [classes](https://github.com/Airhogs777/sb3-theme/wiki/Classes) to `<g>` elements (or in the special case of boolean inputs, `<path>` elements), that make it easy to style Scratch-Blocks. It adds these classes to the following:
 * blocks
 * inputs
 * insertion markers (ghost blocks)
 
-## Using sb3-theme
+## Coding with sb3-theme
 
 sb3-theme stores itself in a variable called `sb3theme`. So to access its methods and properties, you'll use the format `sb3theme.addFilter` (etc). The important ones are highlighted here, but for a full list, see [Methods and Properties](https://github.com/Airhogs777/sb3-theme/wiki/Methods-and-Properties).
 
 ### sb3theme.css
-sb3-theme automatically creates a `<style>` element for you to add CSS to. This makes it particularly convenient for using in userscripts because you can load the script and add styles in one fell swoop. We recommend the format `sb3theme.css.innerHTML += ...` to avoid writing over anybody else's styles.
+sb3-theme automatically creates a `<style>` element for you to add CSS to and stores it in the property `sb3theme.css`. This makes it particularly convenient for using in userscripts because you can load the script and add styles in one fell swoop. We recommend the format `sb3theme.css.innerHTML += ...` to avoid writing over anybody else's styles.
 
 ### sb3theme.addOnChange()
 The `addOnChange` function takes a function as its input. Whenever blocks are added that need to be styled, it'll run the input function. 
