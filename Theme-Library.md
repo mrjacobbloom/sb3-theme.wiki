@@ -1,0 +1,1 @@
+This is a working list of Scratch-Blocks themes made using sb3-theme. To have yours added to the list, [open a new issue](https://github.com/Airhogs777/sb3-theme/issues/new).
