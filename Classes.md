@@ -26,7 +26,7 @@ The block group itself gets the class `block`. The background `<path>` element f
 * `c-else` - an if-else block
 
 # Inputs
-Inputs all receive the `input` class. The background `<path>` element for each input has the class `input-background`. They input will also receive one of the following classes to reflect their type:
+Inputs all receive the `input` class. The background `<path>` element for each input has the class `input-background`. The input will also receive one of the following classes to reflect their type:
 * `input-number`
 * `input-string`
 * `input-dropdown`
