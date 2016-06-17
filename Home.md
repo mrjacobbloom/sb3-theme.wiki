@@ -5,7 +5,7 @@
 
 ## Coding with sb3-theme
 
-sb3-theme stores itself in a variable called `sb3theme`. So to access its methods and properties, you'll use the format `sb3theme.addFilter` (etc). The important ones are highlighted here, but for a full list, see [Methods and Properties](https://github.com/Airhogs777/sb3-theme/wiki/Methods-and-Properties).
+sb3-theme stores itself in a variable called `sb3theme`. Some of its most important methods and properties are highlighted below; for a full list, see [Methods and Properties](https://github.com/Airhogs777/sb3-theme/wiki/Methods-and-Properties).
 
 ### sb3theme.css
 sb3-theme automatically creates a `<style>` element for you to add CSS to and stores it in the property `sb3theme.css`. This makes it particularly convenient for using in userscripts because you can load the script and add styles in one fell swoop. We recommend the format `sb3theme.css.innerHTML += ...` to avoid writing over anybody else's styles.
