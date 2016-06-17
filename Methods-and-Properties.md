@@ -9,7 +9,7 @@ sb3-theme will store itself in a global object called `sb3theme`. So, to access 
 | `sb3theme.getBlocksWithIcon(string)` | `Array` | returns an array of newly-added SVG groups whose icon URL contains the substring `string`. Again, it returns groups, not paths. | [example](https://github.com/Airhogs777/sb3-theme/wiki/Code-Examples#make-stop-block-big) |
 
 ## Properties
-* `sb3theme.css` = for your convenience, a `<style>` tag to add your styles to.
+* `sb3theme.css` - for your convenience, a `<style>` tag to add your styles to.
 
 None of the following properties can be accessed immediately when sb3-theme is initialized. You can access them from within an onChange function:
 * `sb3theme.newBlocks` - an array of blocks that have been added in the last onChange event.
