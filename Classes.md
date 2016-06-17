@@ -12,6 +12,7 @@ The block group itself gets the class `block`. The background `<path>` element f
 * `motion`
 * `control`
 * `events`
+* `insertion-marker` - insertion markers are those "ghost blocks" that appear while you're dragging something. They'll have this class instead of a category name.
 
 ## Shapes
 * `stack`
@@ -25,13 +26,8 @@ The block group itself gets the class `block`. The background `<path>` element f
 * `c-else` - an if-else block
 
 # Inputs
-Inputs all receive the `input` class. They'll also receive one of the following classes to reflect their type:
+Inputs all receive the `input` class. The background `<path>` element for each input has the class `input-background`. They input will also receive one of the following classes to reflect their type:
 * `input-number`
 * `input-string`
 * `input-dropdown`
 * `input-boolean` - this will be on the path itself, as opposed to on a `<group>`
-
-The background `<path>` element for each input has the class `input-background`.
-
-# Other
-* `insertion-marker` - insertion markers are those "ghost blocks" that appear while you're dragging something. They'll have this class.
