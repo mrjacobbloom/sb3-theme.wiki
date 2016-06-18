@@ -7,18 +7,18 @@
 
 sb3-theme stores itself in a variable called `sb3theme`. Some of its most important methods and properties are highlighted below; for a full list, see [Methods and Properties](https://github.com/Airhogs777/sb3-theme/wiki/Methods-and-Properties).
 
-### sb3theme.css
-sb3-theme automatically creates a `<style>` element for you to add CSS to and stores it in the property `sb3theme.css`. This makes it particularly convenient for using in userscripts because you can load the script and add styles in one fell swoop. We recommend the format `sb3theme.css.innerHTML += ...` to avoid writing over anybody else's styles.
+### sb3theme.style()
+sb3-theme automatically creates a `<style>` element for you to add CSS to and stores it in the property `sb3theme.css`. Use the function `sb3theme.style(css_code)` to add new styles to it. This makes it particularly convenient for using in userscripts because you can load the script and add styles in one fell swoop.
 
-### sb3theme.addOnChange()
-The `addOnChange` function takes a function as its input. Whenever blocks are added that need to be styled, it'll run the input function. 
+### sb3theme.onChange()
+The `onChange` function takes a function as its input. Whenever blocks are added that need to be styled, it'll run the input function. 
 
 ### sb3theme.getBlocksWithText() and sb3theme.getBlocksWithIcon()
 These functions both take a string as input and return an array with the matching blocks that have been added in the last onChange cycle. `getBlocksWithText`'s text will be separated by spaces and all inputs will be ignored. So, for example, you might use "wait secs" as input. `getBlocksWithIcon` just searches for a substring of the icon's URL.
 
-These functions and `addOnChange` are best friends. For example, you might use them together to add a class to all new repeat blocks:
+These functions and `onChange` are best friends. For example, you might use them together to add a class to all new repeat blocks:
 ```javascript
-sb3theme.addOnChange(function() {
+sb3theme.onChange(function() {
 
   // find all the blocks with the word "repeat"
   var repeats = sb3theme.getBlocksWithText('repeat');
