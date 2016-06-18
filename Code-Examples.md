@@ -10,14 +10,14 @@
 (function() {
     'use strict';
 
-    sb3theme.css.innerHTML += `
+    sb3theme.style(`
       .input-background {
         fill: black;
       }
       .input text {
         font-family: serif;
         fill: red !important;
-      }`;
+      }`);
 })();
 ```
 Result:
@@ -36,7 +36,7 @@ Result:
 (function() {
     'use strict';
 
-    sb3theme.addOnChange(function() {
+    sb3theme.onChange(function() {
 
       // find all the SVG groups with the icon 'control_stop.svg'
       var stops = sb3theme.getBlocksWithIcon('control_stop.svg');
@@ -46,10 +46,10 @@ Result:
         elem.classList.add("stop");
       });
     });
-    sb3theme.css.innerHTML += `
+    sb3theme.style(`
       .stop .block-background {
         transform: scale(1.5);
-      }`;
+      }`);
 })();
 ```
 Result:
@@ -85,11 +85,11 @@ Result:
             </feMerge>
             </filter>`);
 
-    sb3theme.css.innerHTML += `
+    sb3theme.style(`
       .block .block-background {
         filter: url(#bevelFilter);
         stroke: none;
-      }`;
+      }`);
 })();
 ```
 Result:
@@ -108,8 +108,8 @@ Result:
 // add a blur filter to the SVG
 sb3theme.addFilter(`<filter id="myFilter"> <feGaussianBlur in="SourceGraphic" stdDeviation="3"/> </filter>`);
 
-// "addOnChange" functions run whenever the number of blocks changes
-sb3theme.addOnChange(function() {
+// "onChange" functions run whenever the number of blocks changes
+sb3theme.onChange(function() {
 
   // find all the SVG groups with the word "repeat"
   var repeats = sb3theme.getBlocksWithText('repeat');
