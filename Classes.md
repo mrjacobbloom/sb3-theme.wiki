@@ -12,11 +12,11 @@ The block group itself gets the class `block`. The background `<path>` element f
 * `motion`
 * `control`
 * `events`
-* `insertion-marker` - insertion markers are those "ghost blocks" that appear while you're dragging something. They'll have this class instead of a category name.
+* `insertion-marker` - currently broken. insertion markers are those "ghost blocks" that appear while you're dragging something. They'll have this class instead of a category name.
 
 ## Shapes
 ### Reporters
-* `reporter` - all reporters have this shape
+* `reporter` - all reporters have this class
 * `boolean`
 * `number` - formerly reporter, but now there's a string-reporter shape
 * `string` - this is new. It's rectangular to match the input
