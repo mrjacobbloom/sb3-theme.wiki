@@ -29,4 +29,4 @@ sb3theme.onChange(function(block, type) {
 ```
 
 ### sb3theme.addFilter()
-This function takes a string as input. If the SVG isn't initialized yet, it and waits until everything's ready. Then it parses that string into a valid SVG node and inserts it into the workspace SVG so that the filter can be applied to blocks.
+This function takes a string as input. If the SVG isn't initialized yet, it waits until everything's ready. Then it parses that string into a valid SVG node and inserts it into the workspace SVG so that the filter can be applied to blocks.
