@@ -26,7 +26,7 @@ Blocks that aren't reporters (sometimes called "stack blocks") may have one *or 
 * `hat`
 * `stack`
 * `end` - a terminal/cap block, like `stop this script` or `forever`.
-* `c-block` - a normal c-block, like `if` or `repeat until`
+* `c-block` - any c-block, like `if` or `forever`
 * `else` - an if-else block
 
 # Inputs
