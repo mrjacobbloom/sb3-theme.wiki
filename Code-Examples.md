@@ -36,14 +36,14 @@ Result:
 (function() {
     'use strict';
 
-    sb3theme.onChange(function() {
+    sb3theme.onChange(function(block, type) {
 
-      // find all the SVG groups with the icon 'control_stop.svg'
-      var stops = sb3theme.getBlocksWithIcon('control_stop.svg');
+      // check if the block has "stop" in its type name
+      var isStop = (type.indexOf("stop") != -1);
 
-      // give them all the class name "stop"
-      stops.forEach(function(elem) {
-        elem.classList.add("stop");
+      // if it does, add the class name "stop"
+      if(isStop) {
+        block.classList.add("stop");
       });
     });
     sb3theme.style(`
@@ -108,15 +108,15 @@ Result:
 // add a blur filter to the SVG
 sb3theme.addFilter(`<filter id="myFilter"> <feGaussianBlur in="SourceGraphic" stdDeviation="3"/> </filter>`);
 
-// "onChange" functions run whenever the number of blocks changes
-sb3theme.onChange(function() {
+// "onChange" functions run whenever a new block is added
+sb3theme.onChange(function(block, type) {
 
-  // find all the SVG groups with the word "repeat"
-  var repeats = sb3theme.getBlocksWithText('repeat');
+  // check if the block has the word "repeat"
+  var isRepeat = (type.indexOf("repeat") != -1)
 
-  // give them all the class name "myRepeats"
-  repeats.forEach(function(elem) {
-    elem.classList.add("myRepeats");
+  // if it does, give it the class name "myRepeats"
+  if(isRepeat) {
+    block.classList.add("myRepeats");
   });
 });
 </script>
