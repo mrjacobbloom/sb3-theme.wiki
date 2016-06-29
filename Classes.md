@@ -2,13 +2,6 @@ This is a list of the classes that might be added to a block.
 
 Note that these classes will almost always be added to an input/block's `<g>` element, not the path that represents the background. The one major exception is boolean inputs, which are just a `<path>` element.
 
-## Workspace
-The workspace SVG will ether have the class `horizontal` or `vertical` depending on if it uses the horizontal or vertical grammar.
-
-## Replacement and Insertion
-* `replaceable` - While dragging a reporter around, inputs or other reporters might have a "replacement glow" around them. When this happens, they'll have the class `replaceable`.
-* `insertion-marker` - currently broken. insertion markers are those "ghost blocks" that appear while you're dragging something. They'll have this class instead of a category name.
-
 ## Blocks
 
 The block group itself gets the class `block`. The background `<path>` element for each block has the class `block-background`.
@@ -41,3 +34,11 @@ Inputs all receive the `input` class. The background `<path>` element for each i
 * `input-string`
 * `input-dropdown`
 * `input-boolean` - this will be on the path itself, as opposed to on a `<group>`
+
+## Replacement and Insertion
+* `replaceable` - While dragging a reporter around, inputs or other reporters might have a "replacement glow" around them. When this happens, they'll have the class `replaceable`.
+* `insertion-marker` - currently broken. insertion markers are those "ghost blocks" that appear while you're dragging something. They'll have this class instead of a category name.
+
+## Other
+* The workspace SVG will ether have the class `horizontal` or `vertical` depending on if it uses the horizontal or vertical grammar.
+* In horizontal mode, the icons will have the class `icon`.
