@@ -2,6 +2,10 @@ This is a list of the classes that might be added to a block.
 
 Note that these classes will almost always be added to an input/block's `<g>` element, not the path that represents the background. The one major exception is boolean inputs, which are just a `<path>` element.
 
+# Replacement and Insertion
+While dragging a reporter around, inputs or other reporters might have a "replacement glow" around them. When this happens, they'll have the class `replaceable`.
+* ~~`insertion-marker` - currently broken. insertion markers are those "ghost blocks" that appear while you're dragging something. They'll have this class instead of a category name.~~
+
 # Blocks
 
 The block group itself gets the class `block`. The background `<path>` element for each block has the class `block-background`.
@@ -12,7 +16,6 @@ The block group itself gets the class `block`. The background `<path>` element f
 * `motion`
 * `control`
 * `events`
-* `insertion-marker` - currently broken. insertion markers are those "ghost blocks" that appear while you're dragging something. They'll have this class instead of a category name.
 
 ## Shapes
 ### Reporters
