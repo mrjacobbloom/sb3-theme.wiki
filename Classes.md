@@ -15,15 +15,19 @@ The block group itself gets the class `block`. The background `<path>` element f
 * `insertion-marker` - insertion markers are those "ghost blocks" that appear while you're dragging something. They'll have this class instead of a category name.
 
 ## Shapes
-* `stack`
-* `cap`
+### Reporters
+* `reporter` - all reporters have this shape
 * `boolean`
 * `number` - formerly reporter, but now there's a string-reporter shape
 * `string` - this is new. It's rectangular to match the input
+
+### Non-reporters
+Blocks that aren't reporters (sometimes called "stack blocks") may have one *or more* of these classes depending on its shape. A block will have the `stack` class unless it has the class `hat` or `c-block`. For example, the `forever` block will have the classes `c-block` and `cap`.
 * `hat`
+* `stack`
+* `end` - a terminal/cap block, like `stop this script` or `forever`.
 * `c-block` - a normal c-block, like `if` or `repeat until`
-* `c-end` - a terminal c-block, like `forever`
-* `c-else` - an if-else block
+* `else` - an if-else block
 
 # Inputs
 Inputs all receive the `input` class. The background `<path>` element for each input has the class `input-background`. The input will also receive one of the following classes to reflect their type:
