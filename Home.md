@@ -3,6 +3,7 @@
 * inputs
 * insertion markers (ghost blocks)
 * the workspace itself
+* icons (in horizontal mode)
 
 ## Coding with sb3-theme
 
