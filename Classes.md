@@ -27,7 +27,7 @@ Blocks that aren't reporters (sometimes called "stack blocks") may have one *or 
 * `stack`
 * `end` - a terminal/cap block, like `stop this script` or `forever`.
 * `c-block` - any c-block, like `if` or `forever`
-* `else` - an if-else block
+* `else` - a c-block with more than one substack input (specifically, the `if else` block)
 
 # Inputs
 Inputs all receive the `input` class. The background `<path>` element for each input has the class `input-background`. The input will also receive one of the following classes to reflect their type:
