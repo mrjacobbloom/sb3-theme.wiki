@@ -2,6 +2,7 @@
 * blocks
 * inputs
 * insertion markers (ghost blocks)
+* the workspace itself
 
 ## Coding with sb3-theme
 
