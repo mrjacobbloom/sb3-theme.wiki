@@ -5,28 +5,25 @@
 
 ## Coding with sb3-theme
 
-sb3-theme stores itself in a variable called `sb3theme`. Some of its most important methods and properties are highlighted below; for a full list, see [Methods and Properties](https://github.com/Airhogs777/sb3-theme/wiki/Methods-and-Properties).
+sb3-theme stores itself in a variable called `sb3theme`. Some of its most important methods are highlighted below; for a full list, see [Methods and Properties](https://github.com/Airhogs777/sb3-theme/wiki/Methods-and-Properties).
 
 ### sb3theme.style()
 sb3-theme automatically creates a `<style>` element for you to add CSS to and stores it in the property `sb3theme.css`. Use the function `sb3theme.style(css_code)` to add new styles to it. This makes it particularly convenient for using in userscripts because you can load the script and add styles in one fell swoop.
 
-### sb3theme.onChange()
-The `onChange` function takes a function as its input. Whenever blocks are added that need to be styled, it'll run the input function. 
+### sb3theme.onChange(function(block, type) {})
+The `onChange` method takes a function as its input. Whenever blocks are added that need to be styled, it'll run the input function for each block. Its input function should have 2 arguments: `block` is the SVG group, and `type` is the block's official name within Scratch.
 
-### sb3theme.getBlocksWithText() and sb3theme.getBlocksWithIcon()
-These functions both take a string as input and return an array with the matching blocks that have been added in the last onChange cycle. `getBlocksWithText`'s text will be separated by spaces and all inputs will be ignored. So, for example, you might use "wait secs" as input. `getBlocksWithIcon` just searches for a substring of the icon's URL.
-
-These functions and `onChange` are best friends. For example, you might use them together to add a class to all new repeat blocks:
+For example, you might use them together to add a class to all new repeat blocks:
 ```javascript
-sb3theme.onChange(function() {
+sb3theme.onChange(function(block, type) {
 
-  // find all the blocks with the word "repeat"
-  var repeats = sb3theme.getBlocksWithText('repeat');
+  // see if the block-name contains the word "repeat"
+  var isRepeat = (type.indexOf("repeat") != -1);
 
-  // give them all the class "myRepeats"
-  repeats.forEach(function(elem) {
-    elem.classList.add("myRepeats");
-  });
+  // if it does, add the class "myRepeats"
+  if(isRepeat) {
+    block.classList.add("myRepeats");
+  }
 });
 ```
 
