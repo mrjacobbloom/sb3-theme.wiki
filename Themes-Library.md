@@ -7,7 +7,7 @@ This is a working list of Scratch-Blocks themes made using sb3-theme. To have yo
 // @author       Airhogs777
 // @include      /^.*/(vertical|horizontal)_playground.html?$/
 // @grant        none
-// @require      https://airhogs777.github.io/sb3-theme/sb3-theme.js?a=3
+// @require      https://airhogs777.github.io/sb3-theme/sb3-theme.js
 // ==/UserScript==
 
 (function() {
@@ -36,5 +36,76 @@ This is a working list of Scratch-Blocks themes made using sb3-theme. To have yo
         stroke: none;
         filter: url(#bevelFilter);
       `);
+})();
+```
+
+## PlainText (vertical only)
+```javascript
+// ==UserScript==
+// @name         sb3theme: Bevel Filter
+// @author       Airhogs777
+// @include      /^.*/vertical_playground.html?$/
+// @grant        none
+// @require      https://airhogs777.github.io/sb3-theme/sb3-theme.js
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    sb3theme.style(`
+      .blocklyMainBackground {
+        fill: white !important;
+      }
+      .block-background {
+        fill: white;
+        stroke: none;
+      }
+      .reporter .block-background, .input-background {
+        stroke: gray;
+        fill: white;
+      }
+      .insertion-marker path, .replaceable path {
+        fill: #eee !important;
+        fill-opacity: 1;
+      }
+      .block > text, .input text {
+        fill: black !important;
+      }
+      .blocklyDropDownDiv, .blocklyDropDownArrow {
+        background: #f5f5f5 !important;
+        border-color: gray !important;
+      }
+      .blocklyDropDownDiv .goog-menuitem {
+        color: #555 !important;
+      }`);
+    sb3theme.onChange(function(name, block, classes, blockData) {
+      if(classes.indexOf("c-block") != -1) {
+        var lines = [];
+        for(i in blockData.inputList) {
+          let input = blockData.inputList[i];
+          if(input.name.match(/SUBSTACK/)) {
+            let line = document.createElementNS( sb3theme.svg.namespaceURI , 'line');
+            line.setAttribute("x1", 15);
+            line.setAttribute("x2", 15);
+            line.setAttribute("stroke", "gray");
+            block.appendChild(line);
+            lines.push([input, line]);
+          }
+        }
+
+        function update() {
+          for(i in lines) {
+            let input = lines[i][0];
+            let line = lines[i][1];
+            let y1 = input.connection.y_ - input.sourceBlock_.getRelativeToSurfaceXY().y;
+            line.setAttribute("y1", y1);
+            line.setAttribute("y2", y1 + input.renderHeight);
+          }
+        }
+        update();
+        var observer = new MutationObserver(update);
+        observer.observe(blockData.svgPath_, {attributes: true})
+      }
+    });
 })();
 ```
