@@ -43,3 +43,4 @@ Inputs all receive the `input` class. The background `<path>` element for each i
 ## Other
 * The workspace SVG will ether have the class `horizontal` or `vertical` depending on if it uses the horizontal or vertical grammar.
 * In horizontal mode, the icons will have the class `icon`.
+* Dropdown menus have the class `dropdown-menu`, as well as one of the category classes from above.
