@@ -1,4 +1,4 @@
-Feel free to contribute to this project, I welcome help!
+Feel free to contribute to this project, I welcome help! If you notice a problem, open an issue. If you want to contribute code, feel free to submit a pull request.
 
 ## Code Style
 I'm striving to be ES6-compliant. But there are plenty of new features that I don't understand, which is why you don't see any arrow functions.
