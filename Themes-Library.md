@@ -42,7 +42,7 @@ This is a working list of Scratch-Blocks themes made using sb3-theme. To have yo
 ## PlainText (vertical only)
 ```javascript
 // ==UserScript==
-// @name         sb3theme: Bevel Filter
+// @name         sb3theme: PlainText
 // @author       Airhogs777
 // @include      /^.*/vertical_playground.html?$/
 // @grant        none
