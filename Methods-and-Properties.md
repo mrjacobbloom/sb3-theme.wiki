@@ -4,7 +4,7 @@ sb3-theme will store itself in a global object called `sb3theme`. So, to access 
 | Name  | Returns | Description | Example |
 | --- | ------------- | ----- | --- |
 | `sb3theme.style(string)` | `Void` | add some CSS style to a style tag I've created just for you. | [example](https://github.com/Airhogs777/sb3-theme/wiki/Code-Examples#style-all-inputs) |
-| `sb3theme.onChange(function(block, type) {})` | `Void` | add a function that will run every time a new block is added. `block` is the SVG group for the new block, and `type` is Scratch's name for the block. | [example](https://github.com/Airhogs777/sb3-theme/wiki/Code-Examples#style-a-specific-block) |
+| `sb3theme.onChange(function(name, block, classes, blockData) {})` | `Void` | add a function that will run every time a new block is added. `name` is the block's official name within Scratch, `block` is the SVG group, `classes` are the classes that sb3theme has added to the block, and `blockData` is Blockly's internal data about the block. | [example](https://github.com/Airhogs777/sb3-theme/wiki/Code-Examples#style-a-specific-block) |
 | `sb3theme.addFilter(string)` | `Void` | add a filter to the `<defs>` area of the SVG. Input should be a string containing an entire `<filter>` tag and its contents. If the SVG isn't initialized yet, it'll wait until it is. | [example](https://github.com/Airhogs777/sb3-theme/wiki/Code-Examples#add-bevel-filter) |
 
 ## Properties
