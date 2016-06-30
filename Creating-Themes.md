@@ -57,7 +57,7 @@ This function takes a string as input. If the SVG isn't initialized yet, it wait
 
 Result:
 
-![repeat block with black fill](resources/black-serif-repeat.png)
-![black blocks in the horizontal editor](resources/black-flyout.png)
+![repeat block with black fill](https://github.com/Airhogs777/sb3-theme/raw/master/resources/black-serif-repeat.png)
+![black blocks in the horizontal editor](https://github.com/Airhogs777/sb3-theme/raw/master/resources/black-flyout.png)
 
 #### [See more code examples.](https://github.com/Airhogs777/sb3-theme/wiki/Code-Examples)
