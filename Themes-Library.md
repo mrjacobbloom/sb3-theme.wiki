@@ -6,8 +6,6 @@ sb3-themes are shared as UserScripts. To install them, you'll need a UserScript 
 * Chrome: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en) (note that Chrome has built-in UserScript support but a UserScript manager will make your life much easier)
 * Safari: [Tampermonkey](https://tampermonkey.net/?browser=safari)
 
-Once you've done that, head over to our [Themes Library](https://github.com/Airhogs777/sb3-theme/wiki/Themes-Library) to pick a theme and install it.
-
 ## Themes
 
 ### Bevel Filter
