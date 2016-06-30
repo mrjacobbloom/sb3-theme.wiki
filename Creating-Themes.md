@@ -32,3 +32,32 @@ sb3theme.onChange(function(block, type) {
 
 ### sb3theme.addFilter()
 This function takes a string as input. If the SVG isn't initialized yet, it waits until everything's ready. Then it parses that string into a valid SVG node and inserts it into the workspace SVG so that the filter can be applied to blocks.
+
+## Example: make control blocks black
+```javascript
+// ==UserScript==
+// @name         make control blocks black
+// @include      /^.*/(vertical|horizontal)_playground.html?$/
+// @grant        none
+// @require      https://airhogs777.github.io/sb3-theme/sb3-theme.js
+// ==/UserScript==
+
+(function() {
+    'use strict';
+
+    sb3theme.style(`
+      .control .block-background {
+        fill: black;
+      }
+      .control > text {
+        font-family: serif;
+      }`);
+})();
+```
+
+Result:
+
+![repeat block with black fill](resources/black-serif-repeat.png)
+![black blocks in the horizontal editor](resources/black-flyout.png)
+
+#### [See more code examples.](https://github.com/Airhogs777/sb3-theme/wiki/Code-Examples)
