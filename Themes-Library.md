@@ -64,7 +64,7 @@ This is a working list of Scratch-Blocks themes made using sb3-theme. To have yo
         stroke: gray;
         fill: white;
       }
-      .insertion-marker path, .replaceable path {
+      .insertion-marker > path, .replaceable path {
         fill: #eee !important;
         fill-opacity: 1;
       }
