@@ -36,10 +36,10 @@ Result:
 (function() {
     'use strict';
 
-    sb3theme.onChange(function(block, type) {
+    sb3theme.onChange(function(name, block, classes, blockData) {
 
       // check if the block has "stop" in its type name
-      var isStop = (type.indexOf("stop") != -1);
+      var isStop = (name.indexOf("stop") != -1);
 
       // if it does, add the class name "stop"
       if(isStop) {
@@ -109,10 +109,10 @@ Result:
 sb3theme.addFilter(`<filter id="myFilter"> <feGaussianBlur in="SourceGraphic" stdDeviation="3"/> </filter>`);
 
 // "onChange" functions run whenever a new block is added
-sb3theme.onChange(function(block, type) {
+sb3theme.onChange(function(name, block, classes, blockData) {
 
   // check if the block has the word "repeat"
-  var isRepeat = (type.indexOf("repeat") != -1)
+  var isRepeat = (name.indexOf("repeat") != -1)
 
   // if it does, give it the class name "myRepeats"
   if(isRepeat) {
