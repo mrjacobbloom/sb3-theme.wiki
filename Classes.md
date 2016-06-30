@@ -9,9 +9,10 @@ The block group itself gets the class `block`. The background `<path>` element f
 ### Category Names
 * `operators`
 * `looks`
+* `sounds`
 * `motion`
 * `control`
-* `events`
+* `event`
 
 ### Shapes
 #### Reporters
