@@ -71,11 +71,11 @@ This is a working list of Scratch-Blocks themes made using sb3-theme. To have yo
       .block > text, .input text {
         fill: black !important;
       }
-      .blocklyDropDownDiv, .blocklyDropDownArrow {
+      .dropdown-menu {
         background: #f5f5f5 !important;
         border-color: gray !important;
       }
-      .blocklyDropDownDiv .goog-menuitem {
+      .dropdown-menu .goog-menuitem {
         color: #555 !important;
       }`);
     sb3theme.onChange(function(name, block, classes, blockData) {
