@@ -1,6 +1,16 @@
 This is a working list of Scratch-Blocks themes made using sb3-theme. To have yours added to the list, [open a new issue](https://github.com/Airhogs777/sb3-theme/issues/new).
 
-## Bevel Filter
+## Before you can install a theme
+sb3-themes are shared as UserScripts. To install them, you'll need a UserScript Manager. Choose one of the options below to install one:
+* Firefox: [Greasemonkey](https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/)
+* Chrome: [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en) (note that Chrome has built-in UserScript support but a UserScript manager will make your life much easier)
+* Safari: [Tampermonkey](https://tampermonkey.net/?browser=safari)
+
+Once you've done that, head over to our [Themes Library](https://github.com/Airhogs777/sb3-theme/wiki/Themes-Library) to pick a theme and install it.
+
+## Themes
+
+### Bevel Filter
 ```javascript
 // ==UserScript==
 // @name         sb3theme: Bevel Filter
@@ -39,7 +49,7 @@ This is a working list of Scratch-Blocks themes made using sb3-theme. To have yo
 })();
 ```
 
-## PlainText (vertical only)
+### PlainText (vertical only)
 ```javascript
 // ==UserScript==
 // @name         sb3theme: PlainText
