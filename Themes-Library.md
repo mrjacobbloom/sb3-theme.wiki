@@ -89,7 +89,7 @@ sb3-themes are shared as UserScripts. To install them, you'll need a UserScript 
     sb3theme.onChange(function(name, block, classes, blockData) {
       if(classes.indexOf("c-block") != -1) {
         var lines = [];
-        for(i in blockData.inputList) {
+        for(let i in blockData.inputList) {
           let input = blockData.inputList[i];
           if(input.name.match(/SUBSTACK/)) {
             let line = document.createElementNS( sb3theme.svg.namespaceURI , 'line');
@@ -102,7 +102,7 @@ sb3-themes are shared as UserScripts. To install them, you'll need a UserScript 
         }
 
         function update() {
-          for(i in lines) {
+          for(let i in lines) {
             let input = lines[i][0];
             let line = lines[i][1];
             let y1 = input.connection.y_ - input.sourceBlock_.getRelativeToSurfaceXY().y;
