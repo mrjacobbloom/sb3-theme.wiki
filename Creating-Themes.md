@@ -1,10 +1,10 @@
-**sb3-theme** adds a number of [classes](https://github.com/Airhogs777/sb3-theme/wiki/Classes) to `<g>` elements (or in the special case of boolean inputs, `<path>` elements), that make it easy to style Scratch-Blocks. It adds these classes to the following:
-* blocks
-* inputs
-* dropdown menus
-* insertion markers (ghost blocks)
-* the workspace itself
-* icons (in horizontal mode)
+**sb3-theme** adds a number of [classes](https://github.com/Airhogs777/sb3-theme/wiki/Classes) to `<g>` elements (or in the special case of boolean inputs, `<path>` elements), that make it easy to style Scratch-Blocks. It adds these classes to inputs, blocks, and more.
+
+## Other automatic styles
+sb3-theme automatically styles a few things, which makes it easier to write themes.
+* Dropdown menus
+  * The arrow now inherits its fill and stroke style from its parent menu
+  * if `sb3theme.options.menuColors` is set to true (it is by default), dropdown menus will automatically have the background and border color of the block that created them.
 
 ## Coding with sb3-theme
 
