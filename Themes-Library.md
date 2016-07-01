@@ -60,6 +60,7 @@ sb3-themes are shared as UserScripts. To install them, you'll need a UserScript 
 (function() {
     'use strict';
 
+    sb3theme.options.menuColors = false;
     sb3theme.style(`
       .blocklyMainBackground {
         fill: white !important;
