@@ -9,6 +9,7 @@ sb3-theme will store itself in a global object called `sb3theme`. So, to access 
 
 ## Properties
 * `sb3theme.css` - for your convenience, a `<style>` tag to add your styles to using `sb3theme.style()`.
+* `sb3theme.options.menuColors` - true by default. If true, dropdown menus automatically have the background and border color of the block that created them.
 
 ### onChange-only
 None of the following properties can be accessed immediately when sb3-theme is initialized. You can access them from within an onChange function:
