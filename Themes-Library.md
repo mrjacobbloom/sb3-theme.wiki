@@ -87,7 +87,7 @@ sb3-themes are shared as UserScripts. To install them, you'll need a UserScript 
       .dropdown-menu .goog-menuitem {
         color: #555 !important;
       }`);
-    sb3theme.onChange(function(name, block, classes, blockData) {
+    sb3theme.onNew(function(name, block, classes, blockData) {
       if(classes.indexOf("c-block") != -1) {
         var lines = [];
         for(let i in blockData.inputList) {
