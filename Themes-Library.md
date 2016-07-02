@@ -87,33 +87,30 @@ sb3-themes are shared as UserScripts. To install them, you'll need a UserScript 
       .dropdown-menu .goog-menuitem {
         color: #555 !important;
       }`);
-    sb3theme.onNew(function(name, block, classes, blockData) {
+   sb3theme.onNew(function(name, block, classes, blockData) {
+      blockData.lines = [];
       if(classes.indexOf("c-block") != -1) {
-        var lines = [];
         for(let i in blockData.inputList) {
           let input = blockData.inputList[i];
           if(input.name.match(/SUBSTACK/)) {
             let line = document.createElementNS( sb3theme.svg.namespaceURI , 'line');
             line.setAttribute("x1", 15);
             line.setAttribute("x2", 15);
-            line.setAttribute("stroke", "gray");
+            line.setAttribute("stroke", "red");
             block.appendChild(line);
-            lines.push([input, line]);
+            blockData.lines.push([input, line]);
           }
         }
+      }
+    });
 
-        function update() {
-          for(let i in lines) {
-            let input = lines[i][0];
-            let line = lines[i][1];
-            let y1 = input.connection.y_ - input.sourceBlock_.getRelativeToSurfaceXY().y;
-            line.setAttribute("y1", y1);
-            line.setAttribute("y2", y1 + input.renderHeight);
-          }
-        }
-        update();
-        var observer = new MutationObserver(update);
-        observer.observe(blockData.svgPath_, {attributes: true})
+    sb3theme.onChange(function(name, block, classes, blockData) {
+      for(let i in blockData.lines) {
+        let input = blockData.lines[i][0];
+        let line = blockData.lines[i][1];
+        let y1 = input.connection.y_ - input.sourceBlock_.getRelativeToSurfaceXY().y;
+        line.setAttribute("y1", y1);
+        line.setAttribute("y2", y1 + input.renderHeight);
       }
     });
 })();
