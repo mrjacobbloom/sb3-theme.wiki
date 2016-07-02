@@ -96,7 +96,7 @@ sb3-themes are shared as UserScripts. To install them, you'll need a UserScript 
             let line = document.createElementNS( sb3theme.svg.namespaceURI , 'line');
             line.setAttribute("x1", 15);
             line.setAttribute("x2", 15);
-            line.setAttribute("stroke", "red");
+            line.setAttribute("stroke", "gray");
             block.appendChild(line);
             blockData.lines.push([input, line]);
           }
