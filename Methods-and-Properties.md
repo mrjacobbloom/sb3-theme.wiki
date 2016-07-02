@@ -11,7 +11,8 @@ sb3-theme will store itself in a global object called `sb3theme`. So, to access 
 * `sb3theme.css` - for your convenience, a `<style>` tag to add your styles to using `sb3theme.style()`.
 * `sb3theme.options.menuColors` - true by default. If true, dropdown menus automatically have the background and border color of the block that created them.
 
-### onNew-only
-None of the following properties can be accessed immediately when sb3-theme is initialized. You can access them from within an onNew function:
+### Delayed
+None of the following properties can be accessed immediately when sb3-theme is initialized. You can access them from within an onNew or onChange function:
 * `sb3theme.horizontal` - true if you're in horizontal mode.
 * `sb3theme.svg` - the `<svg>` element in which the editor is housed.
+* `sb3theme.NS` - the SVG's namespace. Useful for creating new elements via [`createElementNS`](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElementNS)
