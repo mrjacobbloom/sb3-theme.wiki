@@ -18,10 +18,10 @@ The `onNew` method takes a function as its input. Whenever blocks are added that
 
 For example, you might use them together to add a class to all new repeat blocks:
 ```javascript
-sb3theme.onNew(function(block, type) {
+sb3theme.onNew(function(name, block, classes, blockData) {
 
   // see if the block-name contains the word "repeat"
-  var isRepeat = (type.indexOf("repeat") != -1);
+  var isRepeat = (name.indexOf("repeat") != -1);
 
   // if it does, add the class "myRepeats"
   if(isRepeat) {
