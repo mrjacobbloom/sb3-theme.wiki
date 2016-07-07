@@ -15,5 +15,6 @@ sb3-theme will store itself in a global object called `sb3theme`. So, to access 
 ### Delayed
 None of the following properties can be accessed immediately when sb3-theme is initialized. You can access them from within an onNew or onChange function:
 * `sb3theme.horizontal` - true if you're in horizontal mode.
+* `sb3theme.colors` - an alias for `Blockly.Colours`. Modifying these colors changes all blocks created going forward.
 * `sb3theme.svg` - the `<svg>` element in which the editor is housed.
 * `sb3theme.NS` - the SVG's namespace. Useful for creating new elements via [`createElementNS`](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElementNS)
