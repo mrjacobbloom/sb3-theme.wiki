@@ -3,15 +3,21 @@
 ## Other automatic styles
 sb3-theme automatically styles a few things, which makes it easier to write themes.
 * Dropdown menus
-  * The arrow now inherits its fill and stroke style from its parent menu
+  * The arrow now inherits its fill and stroke style from its parent menu.
   * if `sb3theme.options.menuColors` is set to true (it is by default), dropdown menus will automatically have the background and border color of the block that created them.
 
 ## Coding with sb3-theme
 
-sb3-theme stores itself in a variable called `sb3theme`. Some of its most important methods are highlighted below; for a full list, see [Methods and Properties](https://github.com/Airhogs777/sb3-theme/wiki/Methods-and-Properties).
+sb3-theme stores itself in a variable called `sb3theme`. Some of its most important methods and properties are highlighted below; for a full list, see [Methods and Properties](https://github.com/Airhogs777/sb3-theme/wiki/Methods-and-Properties).
 
 ### sb3theme.style()
 sb3-theme automatically creates a `<style>` element for you to add CSS to and stores it in the property `sb3theme.css`. Use the function `sb3theme.style(css_code)` to add new styles to it. This makes it particularly convenient for using in userscripts because you can load the script and add styles in one fell swoop.
+
+### sb3theme.colors
+This variable is mapped to Blockly's colors database, so it gives you direct control over the coloring for all blocks that are created going forward. Note that colors must be 6-digit hexidecimal. For example:
+```javascript
+sb3theme.colors.motion.primary = "#FF0000"; // make motion blocks red
+```
 
 ### sb3theme.onNew(function(name, block, classes, blockData) {})
 The `onNew` method takes a function as its input. Whenever blocks are added that need to be styled, it'll run the input function for each block. Its input function should have 4 arguments: `name` is the block's official [name](https://github.com/Airhogs777/sb3-theme/wiki/Block-Names) within Scratch, `block` is the SVG group, `classes` are the classes that sb3theme has added to the block, and `blockData` is Blockly's internal data about the block.
