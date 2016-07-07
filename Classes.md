@@ -18,8 +18,7 @@ The block group itself gets the class `block`. The background `<path>` element f
 #### Reporters
 * `reporter` - all reporters have this class
 * `boolean`
-* `number` - formerly reporter, but now there's a string-reporter shape
-* `string` - this is new. It's rectangular to match the input
+* `strings` - strings and numbers now both have this shape.
 
 #### Non-reporters
 Blocks that aren't reporters (sometimes called "stack blocks") may have one *or more* of these classes depending on its shape. A block will have the `stack` class unless it has the class `hat` or `c-block`. For example, the `forever` block will have the classes `c-block` and `cap`.
@@ -31,8 +30,7 @@ Blocks that aren't reporters (sometimes called "stack blocks") may have one *or 
 
 ## Inputs
 Inputs all receive the `input` class. The background `<path>` element for each input has the class `input-background`. The input will also receive one of the following classes to reflect their type:
-* `input-number`
-* `input-string`
+* `input-string` - this applies to both strings an numbers
 * `input-dropdown`
 * `input-boolean` - this will be on the path itself, as opposed to on a `<group>`
 
