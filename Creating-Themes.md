@@ -14,13 +14,17 @@ sb3-theme stores itself in a variable called `sb3theme`. Some of its most import
 sb3-theme automatically creates a `<style>` element for you to add CSS to and stores it in the property `sb3theme.css`. Use the function `sb3theme.style(css_code)` to add new styles to it. This makes it particularly convenient for using in userscripts because you can load the script and add styles in one fell swoop.
 
 ### sb3theme.colors
-This variable is mapped to Blockly's colors database, so it gives you direct control over the coloring for all blocks that are created going forward. Note that colors must be 6-digit hexidecimal. For example:
-```javascript
-sb3theme.colors.motion.primary = "#FF0000"; // make motion blocks red
-```
+This variable is mapped to Blockly's colors database, so it gives you direct control over the coloring for all blocks that are created going forward. Note that colors must be 6-digit hexidecimal. See the example in the next section for how to use it.
 
-### sb3theme.onNew(function(name, block, classes, blockData) {})
-The `onNew` method takes a function as its input. Whenever blocks are added that need to be styled, it'll run the input function for each block. Its input function should have 4 arguments: `name` is the block's official [name](https://github.com/Airhogs777/sb3-theme/wiki/Block-Names) within Scratch, `block` is the SVG group, `classes` are the classes that sb3theme has added to the block, and `blockData` is Blockly's internal data about the block.
+### sb3theme.onLoad(function() {...})
+This function takes a function as its input, which is run when the Blockly workspace is initialized. This is useful for setting `sb3theme.colors` (which isn't available until then). For example:
+```javascript
+sb3theme.onLoad(function() {
+    sb3theme.colors.motion.primary = "#FF0000"; // make motion blocks red
+});
+```
+### sb3theme.onNew(function(name, block, classes, blockData) {...}) and sb3theme.onChange(...)
+The `onNew` method takes a function as its input. Whenever blocks are added that need to be styled, it'll run the input function for each block. `onChange` functions take the same arguments and run whenever a block's shape changes. Its input function should have 4 arguments: `name` is the block's official [name](https://github.com/Airhogs777/sb3-theme/wiki/Block-Names) within Scratch, `block` is the SVG group, `classes` are the classes that sb3theme has added to the block, and `blockData` is Blockly's internal data about the block.
 
 For example, you might use them together to add a class to all new repeat blocks:
 ```javascript
