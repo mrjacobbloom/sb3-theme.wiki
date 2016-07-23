@@ -3,7 +3,6 @@
 ## Other automatic styles
 sb3-theme automatically styles a few things, which makes it easier to write themes.
 * Dropdown menus
-  * The arrow now inherits its fill and stroke style from its parent menu.
   * if `sb3theme.options.menuColors` is set to true (it is by default), dropdown menus will automatically have the background and border color of the block that created them.
 
 ## Coding with sb3-theme
