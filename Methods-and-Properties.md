@@ -14,7 +14,7 @@ sb3-theme will store itself in a global object called `sb3theme`. So, to access 
 * `sb3theme.options.menuColors` - true by default. If true, dropdown menus automatically have the background and border color of the block that created them.
 
 ### Delayed
-None of the following properties can be accessed immediately when sb3-theme is initialized. You can access them from within an onNew or onChange function:
+None of the following properties can be accessed immediately when sb3-theme is initialized. You can access them from within an onLoad, onNew or onChange function:
 * `sb3theme.horizontal` - true if you're in horizontal mode.
 * `sb3theme.colors` - an alias for `Blockly.Colours`. Modifying these colors changes all blocks created going forward.
 * `sb3theme.svg` - the `<svg>` element in which the editor is housed.
