@@ -43,7 +43,7 @@ sb3-themes are shared as UserScripts. To install them, you'll need a UserScript 
       .block-background {
         stroke: none;
         filter: url(#bevelFilter);
-      `);
+      }`);
 })();
 ```
 
