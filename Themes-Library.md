@@ -10,7 +10,7 @@ sb3-themes are shared as UserScripts. To install them, you'll need a UserScript 
 
 <table width="100%">
   <tr>
-    <th width="60%">
+    <th width="50%">
     <h1>PlainText</h1>
     <br/>
     <a href="https://raw.githubusercontent.com/Airhogs777/sb3-theme/master/themes/PlainText/script.user.js"><img src="https://raw.githubusercontent.com/Airhogs777/sb3-theme/master/resources/download.png"/></a>
@@ -19,7 +19,7 @@ sb3-themes are shared as UserScripts. To install them, you'll need a UserScript 
     <th><img src="https://raw.githubusercontent.com/Airhogs777/sb3-theme/master/themes/PlainText/thumb.png"/></th>
   </tr>
   <tr>
-    <th width="60%">
+    <th width="50%">
     <h1>2</h1>
     <br/>
     <a href="https://raw.githubusercontent.com/Airhogs777/sb3-theme/master/themes/2/script.user.js"><img src="https://raw.githubusercontent.com/Airhogs777/sb3-theme/master/resources/download.png"/></a>
